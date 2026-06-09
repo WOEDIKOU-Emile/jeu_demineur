@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/demineur/Demineur.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Metier/Case.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Metier/CompteurMine.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Metier/EtatCaseEnum.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Metier/Minuteur.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Metier/Niveau.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Metier/Partie.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Metier/EtatJeuEnum.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Presentation/CaseUI.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Presentation/EcouteurCaseUI.java</file>
+            <file>file:/C:/Users/ADMIN/Documents/NetBeansProjects/demineur/src/Presentation/Plateau.java</file>
+        </group>
+    </open-files>
+</project-private>
