@@ -53,13 +53,13 @@ public class CaseUI extends JButton{
     }
     
     public void afficherDrapeau(){
-        URL url = getClass().getResource("/images/drapeau.jpeg");
+        URL url = getClass().getResource("drapeau.jpeg");
         ImageIcon icone = new ImageIcon(url);
         this.setIcon(icone);
     }
     
     public void afficherMine(){
-        URL url = getClass().getResource("/images/mine.jpeg");
+        URL url = getClass().getResource("mine.jpeg");
         ImageIcon icone = new ImageIcon(url);
         this.setIcon(icone);
     }

@@ -90,7 +90,7 @@ public class Case {
         this.ajouterVoisine(voisines, ligne-1, colonne+1);
         
         this.ajouterVoisine(voisines, ligne, colonne-1);
-//        this.ajouterVoisine(voisines, ligne, colonne);
+       this.ajouterVoisine(voisines, ligne, colonne);
         this.ajouterVoisine(voisines, ligne, colonne+1);
         
         this.ajouterVoisine(voisines, ligne+1, colonne-1);
@@ -104,7 +104,7 @@ public class Case {
         try {
             voisines.add(this.partie.getCase(x, y));
         } catch (Exception ex) {
-            
+            System.out.println(ex.getMessage());
         }
     }
     
